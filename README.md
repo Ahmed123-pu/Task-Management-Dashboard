@@ -1,41 +1,98 @@
-# TaskBoard — Simple Task Management Dashboard
+# Mini Trello – Task Management Dashboard
 
-This project is a small Single Page Application (SPA) built with React + Vite. It implements a simplified Trello/Asana-like dashboard that shows Projects and Tasks fetched from a free public API and allows adding/managing tasks locally.
+## 📌 Project Summary
 
-Features
-- Dashboard: list of projects with task counts
-- Project page: three columns (To Do / In Progress / Done) with task cards
-- Add Project and Add Task forms (local state)
-- Move tasks between columns and delete tasks (local only)
-- Persists user-added projects/tasks to `localStorage`
+This project is a **Task Management Dashboard (Mini Trello)** built using **React** as a Single Page Application (SPA).
+The application allows users to manage **projects and tasks** in a Kanban-style board similar to Trello and Asana.
 
-API
-- Uses JSONPlaceholder (https://jsonplaceholder.typicode.com) to fetch projects (`/users`) and tasks (`/posts`).
+Users can:
 
-Run locally
+* View a list of projects
+* View tasks for each project
+* Add new projects and tasks
+* Move tasks between columns (To Do, In Progress, Done)
+* Delete tasks
+
+All task and project management is handled on the **frontend only**, with data fetched from a free public API and stored locally using **LocalStorage**.
+
+---
+
+## 🛠 Technologies Used
+
+* React
+* React Router DOM
+* Tailwind CSS
+* HTML5 Drag & Drop API
+* LocalStorage
+* DummyJSON API (for initial data)
+
+---
+
+## 🚀 How to Run the Project
+
 1. Install dependencies:
 
 ```bash
 npm install
-npm install react-router-dom
 ```
 
-2. Start dev server:
+2. Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Notes
-- No backend required — adds/edits/deletes are handled in client state and saved to `localStorage`.
-- UI libraries are not used (no Material UI / Ant). Styling is CSS-based.
+3. Open the browser and go to:
 
-Team roles (example)
-- Member 1: Routing & Layout
-- Member 2: UI Components
-- Member 3: API & State Logic
-- Member 4: Forms
+```text
+http://localhost:5173
+```
 
-If you want, I can also:
-- Add drag-and-drop (bonus)
-- Add search or dark mode
+---
+
+## 📂 Project Features
+
+* Dashboard page displaying all projects
+* Project tasks page with three columns:
+
+  * To Do
+  * In Progress
+  * Done
+* Add Project page
+* Add Task page
+* Drag & Drop tasks between columns
+* Delete tasks
+* Data persistence using LocalStorage
+
+---
+
+## 👥 Team Roles
+
+This project was developed by a team of four members, with each member responsible for specific tasks:
+
+Ahmed Tarek Yehya Morad:** Routing & Layout (Navigation bar, page structure, routing setup)
+Ibraheem Nasr Mohamed Ahmed:** UI Components (ProjectCard, TaskCard, task columns, styling)
+Adel Mohamed Elsawy:** State Management & API Integration (Fetching data from API, organizing projects and tasks, LocalStorage)
+Ahmed Mohamed Zainhome:** Forms & Validation (Add Project form, Add Task form, input handling and validation)
+
+---
+
+## 📝 Notes
+
+* No backend was used in this project
+* Only GET requests were used for fetching data
+* UI libraries such as Material UI or Ant Design were not used
+* Styling was done using Tailwind CSS
+
+---
+
+## 🌟 Optional Bonus Features Implemented
+
+* Drag & Drop for tasks
+* Saving data to LocalStorage
+
+---
+
+## 📎 GitHub Repository
+
+https://github.com/Ahmed123-pu/Task-Management-Dashboard.git
