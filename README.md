@@ -70,10 +70,10 @@ http://localhost:5173
 
 This project was developed by a team of four members, with each member responsible for specific tasks:
 
-Ahmed Tarek Yehya Morad:** Routing & Layout (Navigation bar, page structure, routing setup)
-Ibraheem Nasr Mohamed Ahmed:** UI Components (ProjectCard, TaskCard, task columns, styling)
-Adel Mohamed Elsawy:** State Management & API Integration (Fetching data from API, organizing projects and tasks, LocalStorage)
-Ahmed Mohamed Zainhome:** Forms & Validation (Add Project form, Add Task form, input handling and validation)
+- Ahmed Tarek Yehya Morad: Routing & Layout (Navigation bar, page structure, routing setup)
+- Ibraheem Nasr Mohamed Ahmed: UI Components (ProjectCard, TaskCard, task columns, styling)
+- Adel Mohamed Elsawy: State Management & API Integration (Fetching data from API, organizing projects and tasks, LocalStorage)
+- Ahmed Mohamed Zainhome: Forms & Validation (Add Project form, Add Task form, input handling and validation)
 
 ---
 
