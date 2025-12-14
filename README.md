@@ -21,7 +21,6 @@ All task and project management is handled on the **frontend only**, with data f
 
 * React
 * React Router DOM
-* Tailwind CSS
 * HTML5 Drag & Drop API
 * LocalStorage
 * DummyJSON API (for initial data)
@@ -82,7 +81,6 @@ This project was developed by a team of four members, with each member responsib
 * No backend was used in this project
 * Only GET requests were used for fetching data
 * UI libraries such as Material UI or Ant Design were not used
-* Styling was done using Tailwind CSS
 
 ---
 
